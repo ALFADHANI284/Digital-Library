@@ -1,0 +1,131 @@
+  <!DOCTYPE html>
+  <html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Library</title>
+    <link rel="stylesheet" href="public/css/style.css">
+  </head>
+  <body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <!-- Logo-->
+      <h1 class="logo"> Digital Library</h1>
+
+      <!-- Navigasi -->
+      <nav class="nav">
+        <a href="index.html" class="active">Beranda</a>
+        <a href="pages/books.html">Buku</a>
+      </nav>
+
+      <!-- Search Bar -->
+      <input 
+        type="text" 
+        class="search-bar" 
+        placeholder="Cari buku..."
+        id="globalSearch"
+      >
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-inner">
+
+      <!-- Teks Hero -->
+      <div class="hero-text">
+        <h2>
+          Premade Book <br>
+          Kindle Covers
+        </h2>
+        <p>
+          Temukan, baca, dan eksplorasi buku digital
+          favoritmu dengan tampilan modern.
+        </p>
+
+        <!-- Tombol CTA -->
+        <a href="pages/books.html" class="btn-primary">
+          Explore Now
+        </a>
+      </div>
+
+      <!-- Gambar Hero -->
+      <div class="hero-image">
+        <img 
+          src="public/assets/images/hero.jpg" 
+          alt="Hero Book"
+        >
+      </div>
+
+    </div>
+  </section>
+
+  <!--  REKOMENDASI BUKU -->
+  <section class="content">
+    <div class="container">
+      <h3 class="section-title">Recommendation</h3>
+
+      <!-- Tempat buku muncul -->
+      <div id="booksContainer" class="book-row"></div>
+    </div>
+  </section>
+
+  <!--- FORM REQUEST BUKU -->
+  <section class="request">
+    <div class="container">
+
+      <!-- Box Form -->
+      <div class="request-box">
+
+        <!-- Judul Form -->
+        <h3>Kontak</h3>
+        <p class="">Request buku yang kamu inginkan</p>
+
+        <!-- Input Nama -->
+        <input 
+          type="text" 
+          placeholder="Nama Lengkap"
+        >
+
+        <!-- Input Kelas -->
+        <input 
+          type="text" 
+          placeholder="Kelas"
+        >
+
+        <!-- Input Judul Buku -->
+        <input 
+          type="text" 
+          placeholder="Judul Buku"
+        >
+
+        <!-- Pesan -->
+        <textarea 
+          rows="4" 
+          placeholder="Pesan / Alasan Request"
+        ></textarea>
+
+        <!-- Tombol Submit -->
+        <button class="btn-primary full">
+          Kirim Request
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Digital Library © 2025</p>
+  </footer>
+
+  <script src="public/js/books.js"></script>
+  <script src="public/js/script.js"></script>
+
+
+
+  </body>
+  </html>

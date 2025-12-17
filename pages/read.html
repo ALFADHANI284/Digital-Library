@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Baca Buku | Digital Library</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../public/css/style.css">
+
+  <!-- PDF.JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body class="read-page">
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container header-inner">
+    <a id="kembaliBtn" class="back-btn">← Kembali</a>
+    <h1 id="readBookTitle" class="read-title">Baca Buku</h1>
+    <div></div>
+  </div>
+</header>
+
+<!-- ================= READER ================= -->
+<main class="reader-wrapper">
+
+  <!-- PDF CANVAS -->
+  <div class="pdf-container">
+    <canvas id="pdfCanvas"></canvas>
+  </div>
+  <div class="reader-controls">
+  <button id="zoomOut">−</button>
+  <button id="prevPage">← Sebelumnya</button>
+  <span id="pageInfo">Halaman 1 / 1</span>
+  <button id="nextPage">Berikutnya →</button>
+  <button id="zoomIn">+</button>
+</div>
+
+
+</main>
+
+<!-- ================= JS ================= -->
+<script src="../public/js/books.js"></script>
+<script src="../public/js/read.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- ================= META ================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ================= TITLE ================= -->
+  <title>Detail Buku | Digital Library</title>
+
+  <!-- ================= CSS ================= -->
+  <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+
+<!-- =====================================================
+     HEADER / NAVBAR (SAMA SEPERTI INDEX)
+===================================================== -->
+<header class="header">
+  <div class="container header-inner">
+
+    <h1 class="logo">Digital Library</h1>
+
+    <nav class="nav">
+      <a href="../index.html">Beranda</a>
+      <a href="books.html" class="active">Buku</a>
+    </nav>
+
+    <input type="text" class="search-bar" placeholder="Cari buku...">
+  </div>
+</header>
+
+<!-- =====================================================
+     DETAIL BUKU
+===================================================== -->
+<section class="detail-section">
+  <div class="container">
+
+    <!-- Card utama -->
+    <div class="detail-card">
+
+      <!-- COVER BUKU -->
+      <div class="detail-cover-wrapper">
+        <img id="bookCover" alt="Cover Buku" class="detail-cover">
+      </div>
+
+      <!-- INFORMASI BUKU -->
+      <div class="detail-info">
+
+        <p><strong>Judul :</strong> <span id="bookTitle"></span></p>
+        <p><strong>Penulis :</strong> <span id="bookAuthor"></span></p>
+        <p><strong>Kategori :</strong> <span id="bookCategory"></span></p>
+        <p><strong>Stock :</strong> <span id="bookStock"></span></p>
+
+        <div class="detail-description">
+          <strong>Deskripsi :</strong>
+          <p id="bookDescription"></p>
+        </div>
+
+        <!-- TOMBOL BACA -->
+        <button id="readBtn" class="btn-primary">
+          Baca Buku
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+<footer class="footer">
+  <p>Digital Library © 2025</p>
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script src="../public/js/books.js"></script>
+<script src="../public/js/detail.js"></script>
+
+</body>
+</html>
